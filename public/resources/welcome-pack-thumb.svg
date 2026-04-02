@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none">
+  <rect width="400" height="240" rx="12" fill="#E8F5E9"/>
+  <rect x="24" y="20" width="352" height="200" rx="8" fill="white" stroke="#C8E6C9" stroke-width="1.5"/>
+  <rect x="40" y="36" width="160" height="14" rx="3" fill="#4CAF50" opacity="0.8"/>
+  <text x="44" y="47" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="white">EAL Welcome Pack</text>
+  <rect x="40" y="60" width="80" height="8" rx="2" fill="#A5D6A7"/>
+  <rect x="40" y="76" width="320" height="1" fill="#E0E0E0"/>
+  <text x="40" y="96" font-family="system-ui, sans-serif" font-size="9" fill="#666">My name is _______________</text>
+  <text x="40" y="114" font-family="system-ui, sans-serif" font-size="9" fill="#666">I am in year _______________</text>
+  <text x="40" y="132" font-family="system-ui, sans-serif" font-size="9" fill="#666">I speak _______________</text>
+  <text x="40" y="150" font-family="system-ui, sans-serif" font-size="9" fill="#666">My teacher is _______________</text>
+  <rect x="40" y="166" width="320" height="1" fill="#E0E0E0"/>
+  <circle cx="320" cy="56" r="24" fill="#C8E6C9"/>
+  <circle cx="320" cy="50" r="8" fill="#81C784"/>
+  <rect x="310" y="60" width="20" height="12" rx="6" fill="#81C784"/>
+  <rect x="40" y="178" width="60" height="22" rx="11" fill="#4CAF50" opacity="0.15"/>
+  <text x="50" y="193" font-family="system-ui, sans-serif" font-size="8" font-weight="600" fill="#2E7D32">30 pages</text>
+  <rect x="108" y="178" width="72" height="22" rx="11" fill="#4CAF50" opacity="0.15"/>
+  <text x="116" y="193" font-family="system-ui, sans-serif" font-size="8" font-weight="600" fill="#2E7D32">Secondary</text>
+</svg>

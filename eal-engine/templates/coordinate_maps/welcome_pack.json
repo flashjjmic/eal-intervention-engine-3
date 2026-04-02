@@ -1,0 +1,14 @@
+{
+  "page_height": 841.89,
+  "page_1": {
+    "_comment": "Cover page — student name, year group, language, teacher",
+    "student_name":  { "x": 255, "y_rl": 166, "font": "Helvetica-Bold", "size": 13 },
+    "year_group":    { "x": 255, "y_rl": 135, "font": "Helvetica-Bold", "size": 13 },
+    "home_language": { "x": 215, "y_rl": 104, "font": "Helvetica-Bold", "size": 13 },
+    "teacher_name":  { "x": 338, "y_rl": 73,  "font": "Helvetica-Bold", "size": 13 }
+  },
+  "page_2": {
+    "_comment": "All About Me — student name",
+    "student_name":  { "x": 80, "y_rl": 641, "font": "Helvetica-Bold", "size": 14 }
+  }
+}
